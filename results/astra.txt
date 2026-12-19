@@ -1,0 +1,6 @@
+PASS: 14 fixed checks and 10000 randomized comparisons
+PLAN 2  start=195  finish=205  slack=4115  yen=0
+4320 min
+SUCCESS
+4321 min
+LATE

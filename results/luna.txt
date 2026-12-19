@@ -1,0 +1,8 @@
+input: YES
+SUCCESS
+input: NO
+NO
+END
+input: PENDING
+PENDING
+END
